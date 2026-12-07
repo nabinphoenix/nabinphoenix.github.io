@@ -4,6 +4,8 @@ import { motion } from 'framer-motion'
 
 import { Globe, GraduationCap, Calendar, Award, Cpu, MapPin, ExternalLink } from 'lucide-react'
 import AnimatedSection from '@/components/AnimatedSection'
+import CertificationsSection from '@/components/CertificationsSection'
+import { experiences } from '@/data/experience'
 
 export default function AboutSection() {
     return (
@@ -35,24 +37,7 @@ export default function AboutSection() {
                     </div>
 
                     <div className="grid grid-cols-1 gap-6">
-                        {[
-                            {
-                                company: 'Tridev Innovation',
-                                position: 'Machine Learning Engineer Intern',
-                                period: 'Sep 2025 – Present',
-                                location: 'Kupondole, Lalitpur',
-                                website: 'https://www.tridevinnovation.com/',
-                                tech: ['Python', 'YOLOv8', 'n8n', 'FastAPI', 'OpenCV', 'AI Agents'],
-                                responsibilities: [
-                                    'Architecting production-ready Computer Vision systems utilizing YOLO-based object detection for real-time industrial applications.',
-                                    'Engineering complex AI automation ecosystems with n8n, significantly optimizing business operations and reducing manual overhead.',
-                                    'Developing high-performance API infrastructures using FastAPI for seamless ML model deployment and cross-system integration.',
-                                    'Designing "Self-Healing" 24/7 intelligent workflows that automate critical business processes across multiple departments.',
-                                    'Collaborating with stakeholders to translate abstract business requirements into scalable, practical AI solutions.'
-                                ],
-                                color: 'border-primary-500 bg-primary-500'
-                            }
-                        ].map((exp, index) => (
+                        {experiences.map((exp, index) => (
                             <motion.div
                                 key={index}
                                 initial={{ opacity: 0, y: 20 }}
@@ -63,17 +48,19 @@ export default function AboutSection() {
                                 <div className="flex flex-col md:flex-row">
                                     {/* Left Panel: Company & Role */}
                                     <div className="md:w-1/3 p-5 sm:p-6 md:p-8 bg-gray-50/50 dark:bg-gray-700/30 border-b md:border-b-0 md:border-r border-gray-100 dark:border-gray-700 flex flex-col justify-center">
-                                        <div className="flex justify-end items-start mb-4">
-                                            <a
-                                                href={exp.website}
-                                                target="_blank"
-                                                rel="noopener noreferrer"
-                                                aria-label={`Visit ${exp.company} website`}
-                                                className="p-2 text-gray-400 hover:text-primary-500 hover:bg-primary-50 dark:hover:bg-primary-900/20 rounded-lg transition-all"
-                                            >
-                                                <ExternalLink size={18} />
-                                            </a>
-                                        </div>
+                                        {exp.website && (
+                                            <div className="flex justify-end items-start mb-4">
+                                                <a
+                                                    href={exp.website}
+                                                    target="_blank"
+                                                    rel="noopener noreferrer"
+                                                    aria-label={`Visit ${exp.company} website`}
+                                                    className="p-2 text-gray-400 hover:text-primary-500 hover:bg-primary-50 dark:hover:bg-primary-900/20 rounded-lg transition-all"
+                                                >
+                                                    <ExternalLink size={18} />
+                                                </a>
+                                            </div>
+                                        )}
 
                                         <h4 className="text-xl md:text-2xl font-bold text-gray-900 dark:text-white mb-1 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors">
                                             {exp.position}
@@ -210,6 +197,9 @@ export default function AboutSection() {
                         ))}
                     </div>
                 </AnimatedSection>
+
+                {/* Certifications */}
+                <CertificationsSection headingLevel="h3" delay={0.5} />
 
                 {/* Languages */}
                 <AnimatedSection delay={0.6}>

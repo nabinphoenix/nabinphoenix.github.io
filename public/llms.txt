@@ -1,7 +1,7 @@
 # Nabin Nepali
 > Machine Learning Engineer & AI Automation Expert based in Kathmandu, Nepal
 
-Nabin Nepali is a Machine Learning Engineer and AI Automation Specialist at Tridev Innovation, Kathmandu. He builds production-ready AI systems, intelligent n8n automation workflows, computer vision applications using YOLO, and scalable ML solutions for businesses in Nepal and globally. Currently pursuing BSc.IT at Techspire College (CGPA 3.5).
+Nabin Nepali is a Machine Learning Engineer, AI Automation Specialist, and R Programming & AWS Teaching Assistant at Techspire College, Kathmandu. He builds production-ready AI systems, intelligent n8n automation workflows, computer vision applications using YOLO, and scalable ML solutions for businesses in Nepal and globally. Currently pursuing BSc.IT at Techspire College (CGPA 3.5).
 
 ## Contact
 
@@ -15,12 +15,22 @@ Nabin Nepali is a Machine Learning Engineer and AI Automation Specialist at Trid
 
 ## Work Experience
 
-### Machine Learning Engineer Intern — Tridev Innovation (Sep 2025 – Present)
-- Architecting production-ready Computer Vision systems using YOLO-based object detection for real-time industrial applications
-- Engineering complex AI automation ecosystems with n8n to optimize business operations
-- Developing high-performance FastAPI infrastructures for ML model deployment
-- Designing self-healing 24/7 intelligent workflows that automate critical business processes
-- Translating business requirements into scalable, practical AI solutions
+### R Programming & AWS Teaching Assistant — Techspire College (Dec 2026 – Present)
+- Assisting students in R programming, covering data manipulation, visualization, and statistical analysis
+- Supporting AWS coursework with hands-on guidance on core cloud services and practical lab exercises
+- Helping students debug code, understand concepts, and complete practical assignments
+
+### AI Automation Engineer — Treeleaf Technologies (March 2026 – July 2026)
+- Designed and built AI-driven automation workflows to reduce manual operations
+- Developed AI agents and integrated them with business systems and APIs
+- Collaborated with teams to turn business requirements into reliable automated solutions
+
+### Machine Learning Engineer Intern — Tridev Innovation (Sep 2025 – Feb 2026)
+- Architected production-ready Computer Vision systems using YOLO-based object detection for real-time industrial applications
+- Engineered complex AI automation ecosystems with n8n to optimize business operations
+- Developed high-performance FastAPI infrastructures for ML model deployment
+- Designed self-healing 24/7 intelligent workflows that automated critical business processes
+- Collaborated with stakeholders to translate business requirements into scalable, practical AI solutions
 
 ## Skills
 
@@ -85,6 +95,10 @@ URL: https://nabinnepali.com.np/projects/103
 - BSc.IT (Information Technology) — Techspire College, 2023–Present, CGPA 3.5
 - +2 Biology — Tulsi Boarding School, GPA 3.31
 - SEE — Bright Pearl Academy, GPA 3.85
+
+## Certifications
+
+- AWS Certified Cloud Practitioner — Amazon Web Services (AWS)
 
 ## Languages
 

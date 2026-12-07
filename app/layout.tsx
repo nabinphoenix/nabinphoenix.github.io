@@ -165,7 +165,9 @@ export default function RootLayout({
                     "Python",
                     "TensorFlow",
                     "PyTorch",
-                    "FastAPI"
+                    "FastAPI",
+                    "AWS",
+                    "Cloud Computing"
                   ],
                   "hasCredential": [
                     {
@@ -173,6 +175,15 @@ export default function RootLayout({
                       "credentialCategory": "degree",
                       "name": "BSc.IT (Bachelor of Science in Information Technology)",
                       "educationalLevel": "Bachelor's Degree"
+                    },
+                    {
+                      "@type": "EducationalOccupationalCredential",
+                      "credentialCategory": "certification",
+                      "name": "AWS Certified Cloud Practitioner",
+                      "recognizedBy": {
+                        "@type": "Organization",
+                        "name": "Amazon Web Services (AWS)"
+                      }
                     }
                   ],
                   "workLocation": {

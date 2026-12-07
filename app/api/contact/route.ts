@@ -22,17 +22,12 @@ export async function POST(req: Request) {
 
         if (scriptUrl) {
             try {
-                const formParams = new URLSearchParams()
-                formParams.append('name', name)
-                formParams.append('email', email)
-                formParams.append('message', message)
-
                 const response = await fetch(scriptUrl, {
                     method: 'POST',
                     headers: {
-                        'Content-Type': 'application/x-www-form-urlencoded',
+                        'Content-Type': 'application/json',
                     },
-                    body: formParams.toString(),
+                    body: JSON.stringify({ name, email, message }),
                     redirect: 'follow'
                 })
 
@@ -40,7 +35,17 @@ export async function POST(req: Request) {
                     const errorText = await response.text()
                     console.warn(`⚠️ Google Script Notification failed (${response.status}):`, errorText.substring(0, 100))
                 } else {
-                    console.log('🚀 Google Script notification sent')
+                    const responseText = await response.text()
+                    try {
+                        const result = JSON.parse(responseText)
+                        if (result.status === 'error') {
+                            console.warn('⚠️ Google Script returned error:', result.message)
+                        } else {
+                            console.log('🚀 Google Script notification sent')
+                        }
+                    } catch {
+                        console.warn('⚠️ Google Script returned non-JSON response:', responseText.substring(0, 100))
+                    }
                 }
             } catch (scriptError) {
                 console.error('⚠️ Google Script Fetch Error:', scriptError)
